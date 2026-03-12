@@ -1,8 +1,7 @@
 jupyter
 ipykernel
 pandas
-plotly
-kaleido
+matplotlib
 nbformat
 openpyxl
 xlrd
